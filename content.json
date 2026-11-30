@@ -616,6 +616,46 @@
       ]
     },
     {
+      "id": "launcher-app",
+      "name": "Blockset",
+      "tagline": {
+        "ru": "Главный экран из блоков",
+        "en": "A home screen made of blocks"
+      },
+      "benefit": {
+        "ru": "Главный экран собираешь сам — из блоков любого размера",
+        "en": "Build your home screen yourself, from blocks of any size"
+      },
+      "summary": {
+        "ru": "Лаунчер для Android: главный экран собирается из блоков любого размера — папок, значков, часов с календарём, поиска, недавних приложений и виджетов. Режимы для работы, выходных и фокуса включаются сами по расписанию, у каждого свои страницы и оформление.",
+        "en": "A launcher for Android: the home screen is built from blocks of any size — folders, icons, a clock with a calendar, search, recent apps and widgets. Modes for work, weekends and focus turn on by themselves on a schedule, each with its own pages and look."
+      },
+      "features": {
+        "ru": [
+          "Блоки любого размера по сетке: папки, значки, часы с календарём, поиск, недавние, виджеты",
+          "Режимы со своими страницами — работа, выходные, фокус — включаются сами по расписанию",
+          "Оформление значков и блоков: форма, цвет, стекло, подписи — меняется прямо на экране",
+          "Поиск по приложениям, контактам и настройкам, список всех приложений с частыми сверху",
+          "Счётчики уведомлений на значках, страницы-ленты и минимализм, раскладка в учётной записи kvp"
+        ],
+        "en": [
+          "Blocks of any size on a grid: folders, icons, a clock with a calendar, search, recents, widgets",
+          "Modes with their own pages — work, weekends, focus — turn on by themselves on a schedule",
+          "The look of icons and blocks: shape, color, glass, names — changed right on the screen",
+          "Search across apps, contacts and settings, the list of all apps with the frequent ones on top",
+          "Notification counts on icons, feed and minimal pages, the layout in your kvp account"
+        ]
+      },
+      "platforms": [
+        {
+          "kind": "android"
+        }
+      ],
+      "ui_langs": [
+        "ru"
+      ]
+    },
+    {
       "id": "subtitle-tools",
       "name": "Subtitle Tools",
       "tagline": {
