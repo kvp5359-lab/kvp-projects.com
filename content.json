@@ -233,7 +233,7 @@
           },
           {
             "title": "Пароли — мимо истории",
-            "text": "Пароли из менеджеров паролей не сохраняются, история живёт только на твоём Mac, а из Time Machine её можно убрать одной настройкой."
+            "text": "Пароли из менеджеров паролей не сохраняются, а из Time Machine историю можно убрать одной настройкой. Без входа в аккаунт история живёт только на твоём Mac, со входом — синхронизируется с телефоном зашифрованной: прочитать её не можем даже мы."
           }
         ],
         "en": [
@@ -247,13 +247,13 @@
           },
           {
             "title": "Passwords skip the history",
-            "text": "Passwords from password managers are never saved, the history lives only on your Mac, and one setting keeps it out of Time Machine."
+            "text": "Passwords from password managers are never saved, and one setting keeps the history out of Time Machine. Without signing in it lives only on your Mac; signed in, it syncs with your phone encrypted — not even we can read it."
           }
         ]
       },
       "summary": {
-        "ru": "История буфера обмена: тексты, ссылки, картинки, файлы и цвета хранятся на твоём Mac и вставляются по ⇧⌘V.",
-        "en": "Clipboard history: texts, links, images, files and colors are kept on your Mac and pasted with ⇧⌘V."
+        "ru": "История буфера обмена: тексты, ссылки, картинки, файлы и цвета копятся на Mac и вставляются по ⇧⌘V, а с Android-телефоном история общая и копии можно отправлять туда и обратно.",
+        "en": "Clipboard history: texts, links, images, files and colors pile up on your Mac and are pasted with ⇧⌘V, the history is shared with your Android phone, and copies can be sent either way."
       },
       "features": {
         "ru": [
@@ -261,14 +261,16 @@
           "Списки: сохраняй нужное навсегда и перетаскивай в другие приложения",
           "Paste Stack: скопируй несколько, и каждое ⌘V вставит следующее",
           "Пароли из менеджеров паролей не сохраняются, историю можно убрать из Time Machine",
-          "Ограничения истории по сроку, количеству и месту"
+          "Ограничения истории по сроку, количеству и месту",
+          "Android: общая история и списки с Mac, отправка копий с телефона на Mac и обратно, всё зашифровано"
         ],
         "en": [
           "A panel of cards with previews, search, paste without formatting",
           "Lists: keep what you need forever and drag it into other apps",
           "Paste Stack: copy several items, and each ⌘V pastes the next",
           "Passwords from password managers are never saved, history can be kept out of Time Machine",
-          "History limits by age, count and disk space"
+          "History limits by age, count and disk space",
+          "Android: a history and lists shared with the Mac, sending copies from the phone to the Mac and back, all encrypted"
         ]
       },
       "platforms": [
@@ -294,6 +296,9 @@
             },
             "command": "osascript -e 'if application \"Cliplark\" is running then tell application \"Cliplark\" to quit'; sleep 2; osascript -e 'tell application \"Finder\" to delete POSIX file \"/Applications/Cliplark.app\"' >/dev/null 2>&1 || echo \"Перетащи Cliplark в Корзину вручную\"; rm -rf ~/Library/Containers/app.cliplark.mac ~/Library/Caches/app.cliplark.mac; while security delete-generic-password -s app.cliplark.mac >/dev/null 2>&1; do :; done; tccutil reset All app.cliplark.mac"
           }
+        },
+        {
+          "kind": "android"
         }
       ],
       "ui_langs": [
